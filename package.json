@@ -1,0 +1,47 @@
+{
+  "name": "cur-ani-inspector",
+  "version": "0.1.0",
+  "description": "Zero-dependency binary parser, hotspot validator, and Windows 11 HiDPI crispness auditor for .cur, .ico, and RIFF ACON .ani cursor files.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "cur-ani-inspector": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/inspector.test.mjs"
+  },
+  "keywords": [
+    "cursor",
+    "cur",
+    "ani",
+    "windows-11",
+    "hidpi",
+    "dpi-scaling",
+    "riff",
+    "acon",
+    "hotspot",
+    "icon"
+  ],
+  "homepage": "https://cursorhero.com/tools/cursor-dpi-benchmark",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/18815292408/cur-ani-inspector.git"
+  },
+  "bugs": {
+    "url": "https://cursorhero.com/contact"
+  },
+  "author": "CursorHero Engineering <support@cursorhero.com> (https://cursorhero.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
