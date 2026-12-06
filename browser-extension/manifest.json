@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "CursorHero .CUR & .ANI HiDPI Inspector",
+  "short_name": "CursorInspector",
+  "version": "0.1.0",
+  "description": "Inspect .cur, .ico, and animated .ani cursor headers, hotspot coordinates, and Windows 11 100%-250% HiDPI scaling sharpness offline.",
+  "homepage_url": "https://cursorhero.com/tools/cursor-dpi-benchmark",
+  "permissions": [],
+  "action": {
+    "default_title": "Inspect .CUR / .ANI Cursor",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

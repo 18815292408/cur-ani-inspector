@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CursorHero .CUR / .ANI Inspector</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-title">
+      <span class="dot"></span>
+      <strong>.CUR / .ANI HiDPI Inspector</strong>
+    </div>
+    <span class="badge">Offline · 0 Perms</span>
+  </header>
+
+  <label class="dropzone" id="dropzone">
+    <input type="file" id="file-input" accept=".cur,.ani,.ico" hidden>
+    <strong>Drop a .cur, .ani, or .ico file</strong>
+    <span>or click to browse local file (parsed 100% in memory)</span>
+  </label>
+
+  <section id="report" class="report" hidden>
+    <div class="verdict" id="verdict"></div>
+    <div class="meta-grid" id="meta-grid"></div>
+    <table class="frame-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Size</th>
+          <th>Hotspot (X, Y)</th>
+          <th>Payload</th>
+        </tr>
+      </thead>
+      <tbody id="frame-tbody"></tbody>
+    </table>
+
+    <div class="dpi-strip">
+      <span>Win11 DPI Verdict:</span>
+      <div class="dpi-pills" id="dpi-pills"></div>
+    </div>
+  </section>
+
+  <footer class="ftr">
+    <a href="https://cursorhero.com/tools/cursor-dpi-benchmark" target="_blank" rel="noopener">Full Windows 11 DPI Benchmark ↗</a>
+    <a href="https://cursorhero.com/image-to-cursor" target="_blank" rel="noopener">Multi-Layer .CUR Export ↗</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
